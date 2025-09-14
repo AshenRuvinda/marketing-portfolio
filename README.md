@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+Marketing Portfolio
+A professional marketing management portfolio website built with React.js and Tailwind CSS.
+Features
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Responsive design with Tailwind CSS
+Routing with react-router-dom
+Reusable components (Navbar, Footer, Button, Card, SectionTitle)
+Pages: Home, About, Services, Achievements, Blog, Contact
+Accessible and semantic HTML
+Mobile-friendly navigation with toggle menu
+Form validation on Contact page
 
-## Available Scripts
+Setup
 
-In the project directory, you can run:
+Clone the repository:git clone <repository-url>
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Install dependencies:npm install
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+Run the development server:npm start
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+Build for production:npm run build
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Dependencies
 
-### `npm run eject`
+React
+React Router DOM
+Tailwind CSS
+React Icons
+Heroicons
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Folder Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+public/: Static assets (favicon, images)
+src/: Source code
+assets/: Images and icons
+components/: Reusable UI components
+pages/: Page components
+layouts/: Layout wrapper
+styles/: Tailwind CSS styles
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
